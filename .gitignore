@@ -1,0 +1,12 @@
+# Dados criados durante o uso local do sistema
+data/store.json
+
+# Dependencias e configuracoes locais
+node_modules/
+.env
+.env.*
+
+# Arquivos do sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
